@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poiret+One&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+:root {
+    --azul-oscuro: #005A8D;
+    --azul-medio: #00838F;
+    --azul-claro: #00ACC1;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+    --teal-suave: #5DA8A0;
+    --fuente1: "Open Sans", sans-serif;
+    --fuente2: "Poiret One", sans-serif;
+	--fuente3: "Roboto", sans-serif;
+}
+/* MODAL DE CHECKOUT */
+.modal-checkout-content {
+    max-width: 1000px !important;
+}
+
+.modal-checkout-content h2 {
+    text-align: center;
+    color: var(--azul-oscuro); /* Azul oscuro - identidad */
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-family: var(--fuente2);
+}
+
+.checkout-columns {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.checkout-form h3,
+.checkout-resumen h3 {
+    color: var(--azul-oscuro);
+    margin-bottom: 20px;
+    font-size: 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--azul-claro); /* Azul claro */
+}
+
+/* FORMULARIO */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--negro);
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: var(--fuente1);
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--azul-oscuro);
+    box-shadow: 0 0 0 3px rgba(0, 90, 141, 0.1);
+    background-color: #FFFFFF;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+/* RESUMEN DEL PEDIDO */
+.checkout-resumen {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+#resumen-items {
+    margin-bottom: 20px;
+}
+
+.resumen-item {
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: var(--blanco);
+    border-radius: 8px;
+    border-left: 4px solid var(--azul-claro); /* Azul claro */
+}
+
+.resumen-item-nombre {
+    font-weight: bold;
+    color: var(--negro);
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.resumen-item-detalles {
+    color: var(--azul-medio); /* Azul medio */
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.resumen-item-precio {
+    color: #28a745; /* Verde para precios */
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.total-checkout {
+    background: linear-gradient(135deg, #E0F7FA 0%, #B2EBF2 100%); /* Gradiente azul */
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.total-checkout h3 {
+    margin: 0;
+    border: none;
+    padding: 0;
+    font-size: 24px;
+    color: var(--negro);
+}
+
+/* BOTÓN ENVIAR PEDIDO */
+.btn-enviar-pedido {
+    width: 100%;
+    padding: 15px;
+    background-color: #25D366; /* Color de WhatsApp */
+    color: var(--blanco);
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.btn-enviar-pedido i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.btn-enviar-pedido:hover {
+    background-color: #20BA5A;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.4);
+}
+
+/* RESPONSIVE CHECKOUT */
+@media(max-width: 768px) {
+    .modal-checkout-content {
+        max-width: 95% !important;
+        padding: 20px;
+    }
+    
+    .checkout-columns {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .modal-checkout-content h2 {
+        font-size: 24px;
+    }
+    
+    .checkout-form h3,
+    .checkout-resumen h3 {
+        font-size: 18px;
+    }
+}
+/* MENSAJE DE CONFIRMACIÓN */
+.confirmacion-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.confirmacion-box {
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 500px;
+    animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.confirmacion-icono {
+    font-size: 80px;
+    margin-bottom: 20px;
+    animation: bounce 0.6s ease;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.confirmacion-box h2 {
+    color: #28a745;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.confirmacion-box p {
+    color: var(--negro);
+    font-size: 18px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.btn-confirmar {
+    background-color: #28a745;
+    color: var(--blanco);
+    border: none;
+    padding: 12px 40px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-confirmar:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+@media(max-width: 480px) {
+    .confirmacion-box {
+        padding: 30px 20px;
+        margin: 0 20px;
+    }
+    
+    .confirmacion-icono {
+        font-size: 60px;
+    }
+    
+    .confirmacion-box h2 {
+        font-size: 24px;
+    }
+    
+    .confirmacion-box p {
+        font-size: 16px;
+    }
+}

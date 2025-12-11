@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactanos</title>
+    <link rel="stylesheet" href="../css/styles-contacto.css"> 
+    <link rel="stylesheet" href="../css/style-header-footer.css">
+    <link rel="stylesheet" href="../css/style-modal-base.css">
+    <link rel="stylesheet" href="../css/style-modal-carrito.css">
+    <link rel="stylesheet" href="../css/style-modal-checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div id="header-logo">
+            <h1>La Fiorentina Gelateria</h1>
+        </div>
+        <div class="menu-icon" id="menu-icon">
+                ☰
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactos.html">Contáctanos</a></li>
+                <li><a href="cuenta.html">Cuenta</a></li>
+            </ul>
+        </nav>
+        <!-- Carrito en header -->
+        <div id="carrito-header">
+            <button id="btn-carrito">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="carrito-count">0</span>
+            </button>
+        </div>
+    </header>
+    <!-- Sección de Contacto -->
+    <section id="contactanos">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Información de contacto -->
+                <div class="box-info">
+                    <h1>CONTÁCTATE CON NOSOTROS</h1>
+                    <p class="subtitle">Estamos aquí para atenderte</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h3>Teléfono</h3>
+                                <p>+51 1 4471338</p>
+                            </div>
+                        </div>
+            
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>lafiorentinaeirl@gmail.com</p>
+                            </div>
+                        </div>
+            
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h3>Ubicación</h3>
+                                <p>Ca. Narciso de la Colina 580,<br>Surquillo 15047, Perú</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Redes sociales -->
+                    <div class="social-media">
+                        <h3>Síguenos</h3>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com" target="_blank">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/51999999999" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Calificación con estrellas interactivas -->
+                    <div class="calificacion-simple">
+                        <h3>¡Califícanos!</h3>
+                        <form id="formCalificacion">
+                            <div class="rating-stars">
+                                <input type="radio" name="calificacion" value="5" id="star5">
+                                <label for="star5" title="5 estrellas">★</label>
+                                
+                                <input type="radio" name="calificacion" value="4" id="star4">
+                                <label for="star4" title="4 estrellas">★</label>
+                                
+                                <input type="radio" name="calificacion" value="3" id="star3">
+                                <label for="star3" title="3 estrellas">★</label>
+                                
+                                <input type="radio" name="calificacion" value="2" id="star2">
+                                <label for="star2" title="2 estrellas">★</label>
+                                
+                                <input type="radio" name="calificacion" value="1" id="star1">
+                                <label for="star1" title="1 estrella">★</label>
+                            </div>
+                            <button type="submit" class="btn-calificar">Enviar Calificación</button>
+                        </form>
+                        <p class="mensaje-calificacion" id="mensaje-calificacion"></p>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="box-formulario">
+                    <h2>Envíanos un Mensaje</h2>
+                    <p class="form-subtitle">Envíanos un mensaje con tu consulta y te responderemos lo antes posible.</p>
+                    <p class="form-subtitle">Si lo prefieres puedes llamarnos al <a href="tel:+5114471338">+51 1 4471338</a></p>
+                    
+                    <form id="formContacto" method="post" enctype="multipart/form-data">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nombre">Nombre Completo *</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico *</label>
+                                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="asunto">Asunto *</label>
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta General</option>
+                                <option value="pedido">Pedido Especial</option>
+                                <option value="evento">Eventos y Catering</option>
+                                <option value="sugerencia">Sugerencia</option>
+                                <option value="reclamo">Reclamo</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Cómo podemos ayudarte?" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="archivo">Archivo Adjunto <span class="optional">(opcional)</span></label>
+                            <input type="file" id="archivo" name="archivo" accept="image/*,.pdf,.doc,.docx">
+                        </div>
+                        
+                        <button type="submit" class="btn-enviar">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                        
+                        <p class="mensaje-form" id="mensaje-form"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Este modal sirve para TODOS los helados -->
+    <div id="modal-producto" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            
+            <!-- Cuerpo del modal dividido en dos columnas -->
+            <div class="modal-body">
+                <!-- COLUMNA IZQUIERDA: Imagen -->
+                <div class="modal-imagen-container">
+                    <img id="modal-imagen" src="" alt="">
+                </div>
+                
+                <!-- COLUMNA DERECHA: Todas las opciones -->
+                <div class="modal-opciones">
+                    <h2 id="modal-titulo">Helado blueberry</h2>
+                    
+                    <!-- Selector de presentación -->
+                    <div class="presentacion-selector">
+                        <h3>Selecciona la presentación:</h3>
+                        <div class="opciones-presentacion">
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="1-bola" data-precio="6.5">
+                                <span>1 Bola - S/ 6.50</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="2-bolas" data-precio="10">
+                                <span>2 Bolas - S/ 10.00</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="3-bolas" data-precio="14">
+                                <span>3 Bolas - S/ 14.00</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="1/2-litro" data-precio="30">
+                                <span>1/2 Litro - S/ 30.00</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="1-litro" data-precio="45">
+                                <span>1 Litro - S/ 45.00</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Selector de cantidad -->
+                    <div class="cantidad-selector">
+                        <label>Cantidad:</label>
+                        <button class="btn-menos">-</button>
+                        <input type="number" id="modal-cantidad" value="1" min="1" readonly>
+                        <button class="btn-mas">+</button>
+                    </div>
+                    
+                    <!-- Precio total -->
+                    <div class="precio-total">
+                        <h3>Total: S/ <span id="precio-total">0.00</span></h3>
+                    </div>
+                    
+                    <!-- Botones de acción -->
+                    <div class="modal-buttons">
+                        <button class="btn btn-agregar-carrito">Añadir al carrito</button>
+                        <button class="btn btn-comprar-ya">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal del carrito completo -->
+    <div id="modal-carrito" class="modal">
+        <div class="modal-content modal-carrito-content">
+            <span class="close">&times;</span>
+            <h2>Tu Carrito</h2>
+            
+            <div id="carrito-items">
+                <!-- Los items se agregan dinámicamente con JavaScript -->
+            </div>
+            
+            <div class="carrito-resumen">
+                <h3>Subtotal: S/ <span id="carrito-subtotal">0.00</span></h3>
+                <button class="btn btn-finalizar">Finalizar compra</button>
+                <button class="btn btn-vaciar">Vaciar carrito</button>
+            </div>
+        </div>
+    </div>
+    <!-- Modal de Checkout -->
+    <div id="modal-checkout" class="modal">
+        <div class="modal-content modal-checkout-content">
+            <span class="close">&times;</span>
+            <h2>Finalizar Compra</h2>
+
+            <form id="form-checkout">
+                <div class="checkout-columns">
+                    <!-- Columna izquierda: Datos del cliente -->
+                    <div class="checkout-form">
+                        <h3>Datos de entrega</h3>
+
+                        <div class="form-group">
+                            <label for="checkout-nombre">Nombre completo *</label>
+                            <input type="text" id="checkout-nombre" required placeholder="Ej: Juan Pérez">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="checkout-telefono" required placeholder="Ej: 999 999 999">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-email">Email (opcional)</label>
+                            <input type="email" id="checkout-email" placeholder="tu@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-direccion">Dirección de entrega *</label>
+                            <textarea id="checkout-direccion" rows="3" required placeholder="Calle, número, distrito, referencias..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-notas">Notas adicionales</label>
+                            <textarea id="checkout-notas" rows="2" placeholder="Alguna indicación especial..."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha: Resumen del pedido -->
+                    <div class="checkout-resumen">
+                        <h3>Resumen del Pedido</h3>
+                        <div id="resumen-items"></div>
+                        <div class="total-checkout">
+                            <h3>Total: S/ <span id="total-checkout">0.00</span></h3>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-enviar-pedido">
+                    <i class="fab fa-whatsapp"></i> Enviar Pedido por WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+    <!-- Modal de Confirmación -->
+    <div id="modal-confirmacion" class="confirmacion-overlay" style="display: none;">
+        <div class="confirmacion-box">
+            <div class="confirmacion-icono">✅</div>
+            <h2>¡Pedido Enviado!</h2>
+            <p>Tu pedido ha sido enviado por WhatsApp.</p>
+            <p>Pronto nos pondremos en contacto contigo.</p>
+            <button class="btn-confirmar" id="btn-cerrar-confirmacion">Entendido</button>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contactos.html">Contáctanos</a></li>
+                    <li><a href="cuenta.html">Cuenta</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Ca. Narciso de la Colina 580,<br> Surquillo 15047, Perú</p>
+                <p><i class="fas fa-phone"></i> +51 1 4471338</p>
+                <p><i class="fas fa-envelope"></i> lafiorentinaeirl@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Derechos reservados de La Fiorentina Gelateria</p>
+        </div>
+    </footer>
+    <script src="../javaScript/menu-icon.js"></script>
+    <script src="../javaScript/contacto.js"></script>
+    <script src="../javaScript/productos.js"></script>    
+    <script src="../javaScript/carrito.js"></script>        
+    <script src="../javaScript/modal.js"></script>         
+    <script src="../javaScript/checkout.js"></script>    
+    <script src="../javaScript/main.js"></script>          
+</body>
+</html>

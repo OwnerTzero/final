@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelateria</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-header-footer.css">
+    <link rel="stylesheet" href="css/style-modal-base.css">
+    <link rel="stylesheet" href="css/style-modal-carrito.css">
+    <link rel="stylesheet" href="css/style-modal-checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div id="header-logo">
+            <h1>La Fiorentina Gelateria</h1>
+        </div>
+        <nav id="navbar">
+            <div class="menu-icon" id="menu-icon">
+                ☰
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="paginas/productos.html">Productos</a></li>
+                <li><a href="paginas/nosotros.html">Nosotros</a></li>
+                <li><a href="paginas/contactos.html">Contáctanos</a></li>
+                <li><a href="paginas/cuenta.html">Cuenta</a></li>
+            </ul>
+        </nav>
+        <!-- Carrito en header -->
+        <div id="carrito-header">
+            <button id="btn-carrito">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="carrito-count">0</span>
+            </button>
+        </div>
+    </header>
+    <section>
+        <div class="banner">
+            <div class="banner-content">
+                <h2>Bienvenido a La Fiorentina Gelateria</h2>
+                <p>Descubre el placer de los helados artesanales, donde la tradición y la innovación se fusionan
+                    <br> para ofrecerte una experiencia única en cada bocado.
+                </p>
+                <a href="paginas/contactos.html" class="btn-contacto">
+                    Contáctanos
+                <i class="fas fa-paper-plane"></i>
+            </a>
+            </div>
+        </div>
+    </section>
+    <main>
+        <hr class="separator">
+        <section id="tablas-container">
+            <div class="tabla-productos">
+                <div class="tabla-header">
+                    <i class="fas fa-ice-cream"></i>
+                    <h2>SABORES DEL DÍA</h2>
+                </div>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td><i class="fas fa-circle"></i> Chocolate</td>
+                            <td><i class="fas fa-circle"></i> Blueberry</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-circle"></i> Capuccino</td>
+                            <td><i class="fas fa-circle"></i> Coco</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-circle"></i> Cocomango</td>
+                            <td><i class="fas fa-circle"></i> Fresa</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-circle"></i> Frutos del bosque</td>
+                            <td><i class="fas fa-circle"></i> Lúcuma</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-circle"></i> Menta granizada</td>
+                            <td><i class="fas fa-circle"></i> Pistacho</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-circle"></i> Queso Helado</td>
+                            <td><i class="fas fa-circle"></i> Vainilla</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="tabla-precios">
+                <div class="tabla-header">
+                    <i class="fas fa-tags"></i>
+                    <h2>PRECIOS</h2>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-box"></i> Cantidad</th>
+                            <th><i class="fas fa-money-bill-wave"></i> Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1 Litro</td>
+                            <td class="precio">S/ 45.00</td>
+                        </tr>
+                        <tr>
+                            <td>1/2 Litro</td>
+                            <td class="precio">S/ 30.00</td>
+                        </tr>
+                        <tr>
+                            <td>1 Bola</td>
+                            <td class="precio">S/ 6.50</td>
+                        </tr>
+                        <tr>
+                            <td>2 Bolas</td>
+                            <td class="precio">S/ 10.00</td>
+                        </tr>
+                        <tr>
+                            <td>3 Bolas</td>
+                            <td class="precio">S/ 14.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="novedades" class="espaciado">
+            <hr class="separator">
+            <div class="contenedor">
+                <h2>Novedades</h2>
+                <p class="parrafo">Cada sabor es creado con ingredientes frescos y naturales, sin aditivos ni preservantes. Disfruta nuestras últimas innovaciones</p>
+                <div class="contenedor-nov" id="contenedor-novedades">
+                </div>
+            </div>
+        </section>
+
+        <section id="sabores" class="espaciado">
+            <hr class="separator">
+            <div class="contenedor">
+                <h2>Nuestros Sabores</h2>
+                <p>En La Fiorentina Gelatería, el sabor y la calidad son nuestra prioridad,<br> ¡ven y descubre por qué
+                    somos tu mejor opción en helados artesanales en Lima!</p>
+                <div class="contenedor-sabores" id="contenedor-sabores">
+                </div>
+                <div class="btn-verMas-Content">
+                    <a href="paginas/productos.html" class="btn-verMas">
+                        Ver Todos los Productos
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-producto" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            
+            <div class="modal-body">
+                <div class="modal-imagen-container">
+                    <img id="modal-imagen" src="" alt="">
+                </div>
+                
+                <div class="modal-opciones">
+                    <h2 id="modal-titulo">Helado blueberry</h2>
+                    
+                    <div class="presentacion-selector">
+                        <h3>Selecciona la presentación:</h3>
+                        <div class="opciones-presentacion">
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="1-bola" data-precio="6.5">
+                                <span>1 Bola - S/ 6.50</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="2-bolas" data-precio="10">
+                                <span>2 Bolas - S/ 10.00</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="3-bolas" data-precio="14">
+                                <span>3 Bolas - S/ 14.00</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="1/2-litro" data-precio="30">
+                                <span>1/2 Litro - S/ 30.00</span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="presentacion" value="1-litro" data-precio="45">
+                                <span>1 Litro - S/ 45.00</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="cantidad-selector">
+                        <label>Cantidad:</label>
+                        <button class="btn-menos">-</button>
+                        <input type="number" id="modal-cantidad" value="1" min="1" readonly>
+                        <button class="btn-mas">+</button>
+                    </div>
+                    
+                    <div class="precio-total">
+                        <h3>Total: S/ <span id="precio-total">0.00</span></h3>
+                    </div>
+                    
+                    <div class="modal-buttons">
+                        <button class="btn btn-agregar-carrito">Añadir al carrito</button>
+                        <button class="btn btn-comprar-ya">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-carrito" class="modal">
+        <div class="modal-content modal-carrito-content">
+            <span class="close">&times;</span>
+            <h2>Tu Carrito</h2>
+            
+            <div id="carrito-items">
+            </div>
+            <div class="carrito-resumen">
+                <h3>Subtotal: S/ <span id="carrito-subtotal">0.00</span></h3>
+                <button class="btn btn-finalizar">Finalizar compra</button>
+                <button class="btn btn-vaciar">Vaciar carrito</button>
+            </div>
+        </div>
+    </div>
+    <div id="modal-checkout" class="modal">
+        <div class="modal-content modal-checkout-content">
+            <span class="close">&times;</span>
+            <h2>Finalizar Compra</h2>
+
+            <form id="form-checkout">
+                <div class="checkout-columns">
+                    <div class="checkout-form">
+                        <h3>Datos de entrega</h3>
+
+                        <div class="form-group">
+                            <label for="checkout-nombre">Nombre completo *</label>
+                            <input type="text" id="checkout-nombre" required placeholder="Ej: Juan Pérez">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="checkout-telefono" required placeholder="Ej: 999 999 999">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-email">Email (opcional)</label>
+                            <input type="email" id="checkout-email" placeholder="tu@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-direccion">Dirección de entrega *</label>
+                            <textarea id="checkout-direccion" rows="3" required placeholder="Calle, número, distrito, referencias..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkout-notas">Notas adicionales</label>
+                            <textarea id="checkout-notas" rows="2" placeholder="Alguna indicación especial..."></textarea>
+                        </div>
+                    </div>
+                    <div class="checkout-resumen">
+                        <h3>Resumen del Pedido</h3>
+                        <div id="resumen-items"></div>
+                        <div class="total-checkout">
+                            <h3>Total: S/ <span id="total-checkout">0.00</span></h3>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-enviar-pedido">
+                    <i class="fab fa-whatsapp"></i> Enviar Pedido por WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+    <div id="modal-confirmacion" class="confirmacion-overlay" style="display: none;">
+        <div class="confirmacion-box">
+            <div class="confirmacion-icono">✅</div>
+            <h2>¡Pedido Enviado!</h2>
+            <p>Tu pedido ha sido enviado por WhatsApp.</p>
+            <p>Pronto nos pondremos en contacto contigo.</p>
+            <button class="btn-confirmar" id="btn-cerrar-confirmacion">Entendido</button>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="paginas/productos.html">Productos</a></li>
+                    <li><a href="paginas/nosotros.html">Nosotros</a></li>
+                    <li><a href="paginas/contactos.html">Contáctanos</a></li>
+                    <li><a href="paginas/cuenta.html">Cuenta</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Ca. Narciso de la Colina 580,<br> Surquillo 15047, Perú</p>
+                <p><i class="fas fa-phone"></i> +51 1 4471338</p>
+                <p><i class="fas fa-envelope"></i> lafiorentinaeirl@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Derechos reservados de La Fiorentina Gelateria</p>
+        </div>
+    </footer>
+    <script src="javaScript/menu-icon.js"></script>
+    <script src="javaScript/productos.js"></script>
+    <script>
+        const contenedorNovedades = document.getElementById('contenedor-novedades');
+        let htmlNovedades = '';
+        
+        const novedades = [
+            'blueberry',
+            'bosque',
+            'capuccino'
+        ];
+        
+        for (let i = 0; i < novedades.length; i++) {
+            const key = novedades[i];
+            const producto = productos[key];
+            const rutaImagen = obtenerRutaImagen(producto.imagen);
+            
+            const precioMinimo = producto.precios["1-bola"];
+            
+            htmlNovedades += `
+                <div class="prod-nov card-item" data-producto="${key}">
+                    <img src="${rutaImagen}" alt="${producto.nombre}">
+                    <div class="cap">
+                        <h3>${producto.nombre}</h3>
+                        <p class="precio-desde">Desde S/ ${precioMinimo.toFixed(2)}</p>
+                        <button class="btn-ver-opciones" data-producto="${key}">Ver opciones</button>
+                    </div>
+                </div>
+            `;
+        }
+        
+        contenedorNovedades.innerHTML = htmlNovedades;
+    </script>
+    <script>
+        const contenedor = document.getElementById('contenedor-sabores');
+        let html = '';
+        
+        const saboresMostrar = [
+            'chocolate',
+            'fresa', 
+            'coco',
+            'cocomango',
+            'lucuma',
+            'menta',
+            'pistacho',
+            'queso',
+            'vainilla',
+            'bosque'
+        ];
+
+        for (let i = 0; i < saboresMostrar.length; i++) {
+            const key = saboresMostrar[i];
+            const helado = productos[key];
+            const rutaImagen = obtenerRutaImagen(helado.imagen);
+            
+            html += `
+                <div class="sabor-item">
+                    <img src="${rutaImagen}" alt="${helado.nombre}" class="h-sab">
+                    <div class="cap-s">
+                        <h3>${helado.nombre}</h3>
+                        <h3>${helado.nombre.replace('Helado de ', '').replace('Helado ', '')}</h3>
+                        <button class="btn-ver-opciones" data-producto="${key}">Ver opciones</button>
+                    </div>
+                </div>
+            `;
+        }
+
+        contenedor.innerHTML = html;
+    </script>
+    <script src="javaScript/carrito.js"></script>       
+    <script src="javaScript/modal.js"></script>          
+    <script src="javaScript/checkout.js"></script>       
+    <script src="javaScript/main.js"></script>
+</body>
+</html>

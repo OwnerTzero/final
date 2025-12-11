@@ -1,0 +1,787 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poiret+One&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+:root {
+    --azul-oscuro: #005A8D;
+    --azul-medio: #00838F;
+    --azul-claro: #00ACC1;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+    --teal-suave: #5DA8A0;
+    /* Variables para las tipografias */
+    --fuente1: "Open Sans", sans-serif;
+    --fuente2: "Poiret One", sans-serif;
+	--fuente3: "Roboto", sans-serif;
+}
+/*----------------------------------------------------------------------------------------*/
+/* FONDO MAIN ACTUALIZADO */
+main{
+    background: var(--blanco);
+}
+/*BANNER ACTUALIZADO*/
+.banner{
+    background: url(../imagenes/portada.webp) no-repeat center center fixed;
+    min-height: 110vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+}
+
+.banner::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5)); /* Sombreado negro mantenido */
+    z-index: 1;
+}
+.banner-content{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-size: 35px;
+}
+
+.banner-content h2{
+    color: var(--blanco);
+    margin-bottom: 20px;
+    font-family: var(--fuente2);
+}
+
+.banner-content p{
+    font-size: 25px;
+    padding-top: 17px;
+    padding-bottom: 30px;
+    color: var(--blanco);
+    font-family: var(--fuente3);
+}
+
+/* Botón Contáctanos ACTUALIZADO A AZUL */
+.btn-contacto{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background: linear-gradient(135deg, var(--azul-medio) 0%, var(--azul-oscuro) 100%); /* var(--azul-medio) a var(--azul-oscuro) */
+    color: var(--blanco);
+    border: 2px solid transparent;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: var(--fuente3);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 131, 143, 0.4); /* Sombra azul medio */
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Efecto de brillo al pasar el mouse */
+.btn-contacto::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-contacto:hover::before {
+    left: 100%;
+}
+
+.btn-contacto:hover{
+    background: linear-gradient(135deg, var(--azul-claro) 0%, var(--azul-medio) 100%); /* var(--azul-claro) a var(--azul-medio) */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 172, 193, 0.6); /* Sombra azul claro */
+    border-color: var(--blanco);
+}
+
+.btn-contacto i {
+    transition: transform 0.3s ease;
+}
+
+.btn-contacto:hover i {
+    transform: translateX(5px);
+}
+
+.btn-contacto:active {
+    transform: translateY(-1px) scale(1.02);
+}
+
+/* Responsive Banner */
+@media(max-width: 768px) {
+    .banner{
+        min-height: 80vh;
+        background-attachment: scroll;
+    }
+    
+    .banner-content{
+        font-size: 28px;
+        padding: 0 20px;
+    }
+    
+    .banner-content h2{
+        font-size: 32px;
+    }
+    
+    .banner-content p{
+        font-size: 18px;
+    }
+    
+    .btn-contacto {
+        padding: 12px 28px;
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 480px) {
+    .banner{
+        min-height: 70vh;
+    }
+    
+    .banner-content{
+        font-size: 24px;
+    }
+    
+    .banner-content h2{
+        font-size: 28px;
+    }
+    
+    .banner-content p{
+        font-size: 16px;
+        padding-bottom: 20px;
+    }
+    
+    .btn-contacto {
+        padding: 10px 24px;
+        font-size: 15px;
+    }
+}
+/*-------------------------------------------------------------------------------------------*/
+/*CONTENEDOR*/
+.contenedor{
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+/*-------------------------------------------------------------------------------------------*/
+/*ESPACIADO*/
+.espaciado{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+/*---------------------------------------------------------------------------------------------*/
+/*TABLAS*/
+.separator {
+    width: 80%;
+    margin: 0 auto 20px;
+    border: none;
+    border-top: 2px solid var(--azul-claro); 
+}
+
+#tablas-container {
+    display: flex;
+    justify-content: center;   
+    align-items: flex-start;   
+    gap: 4rem;                 
+    margin: 0 auto;
+    flex-wrap: wrap;
+    color: var(--azul-oscuro); 
+    padding: 40px 20px 60px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Contenedor para unir header y tabla */
+.tabla-productos, 
+.tabla-precios {
+    text-align: center;
+    animation: fadeInUp 0.6s ease;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 90, 141, 0.15); /* Sombra azul oscuro */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 380px;
+    max-width: 100%;
+    background-color: var(--blanco); 
+    border: 2px solid var(--azul-claro); 
+}
+
+.tabla-productos:hover, 
+.tabla-precios:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 90, 141, 0.25); /* Sombra azul oscuro más intensa */
+}
+
+/* Header de las tablas actualizado */
+.tabla-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(135deg, var(--azul-medio) 0%, var(--azul-oscuro) 100%); /* Azul medio a oscuro */
+    padding: 18px 25px;
+}
+
+.tabla-header i {
+    font-size: 28px;
+    color: var(--blanco); 
+}
+
+.tabla-header h2 {
+    margin: 0;
+    font-size: 26px;
+    color: var(--blanco); 
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: var(--fuente2);
+}
+
+/* Tablas */
+#tablas-container table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: var(--blanco); 
+}
+
+#tablas-container thead {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, #003d5c 100%); /* Azul oscuro a más oscuro */
+}
+
+#tablas-container th {
+    color: var(--blanco); /* Blanco */
+    font-weight: bold;
+    padding: 15px 12px;
+    font-size: 16px;
+    text-align: center;
+    border: none;
+    font-family: var(--fuente3);
+}
+
+
+#tablas-container th i {
+    margin-right: 8px;
+    color: #4DD0E1; 
+}
+
+#tablas-container tbody tr {
+    transition: all 0.3s ease;
+}
+
+#tablas-container tbody tr:nth-child(even) {
+    background-color: #F0F9FA; 
+}
+
+#tablas-container tbody tr:hover {
+    background-color: rgba(0, 172, 193, 0.1); /* Azul claro transparente */
+    transform: scale(1.02);
+}
+
+#tablas-container td {
+    border: none;
+    padding: 14px 15px;
+    font-size: 16px;
+    text-align: center;
+    color: var(--azul-oscuro);
+    font-weight: 500;
+    font-family: var(--fuente3);
+}
+
+/* Iconos circulares en sabores */
+.tabla-productos td i {
+    font-size: 8px;
+    margin-right: 8px;
+    color: var(--azul-claro); 
+}
+
+
+/* Estilo para los precios */
+.precio {
+    font-weight: bold;
+    color: var(--azul-medio); 
+    font-size: 18px;
+}
+
+#tablas-container tbody tr:hover .precio {
+    color: var(--azul-oscuro); 
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+    #tablas-container {
+        gap: 3rem;
+        padding: 30px 20px 50px;
+    }
+    
+    .tabla-productos, 
+    .tabla-precios {
+        width: 350px;
+    }
+}
+
+@media (max-width: 720px) {
+    #tablas-container {
+        gap: 2rem;
+        padding: 20px 15px 40px;
+    }
+    
+    .tabla-productos, 
+    .tabla-precios {
+        width: 100%;
+    }
+    
+    .tabla-header {
+        padding: 15px 20px;
+    }
+    
+    .tabla-header h2 {
+        font-size: 22px;
+    }
+    
+    .tabla-header i {
+        font-size: 24px;
+    }
+    
+    #tablas-container td, 
+    #tablas-container th {
+        font-size: 15px;
+        padding: 12px 10px;
+    }
+    
+    .precio {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    #tablas-container {
+        padding: 15px 10px 30px;
+    }
+    
+    .tabla-header {
+        padding: 12px 15px;
+    }
+    
+    .tabla-header h2 {
+        font-size: 18px;
+    }
+    
+    .tabla-header i {
+        font-size: 20px;
+    }
+    
+    #tablas-container td, 
+    #tablas-container th {
+        font-size: 14px;
+        padding: 10px 8px;
+    }
+}
+
+/*---------------------------------------------------------------------------------------------*/
+/* NOVEDADES ACTUALIZADO */
+#novedades{
+    padding: 5px 50px;
+    border-radius: 10px;
+    margin: 10px 0px;
+    text-align: center;
+}
+
+#novedades h2{
+    font-size: 40px;
+    margin: 1px;
+    font-family: var(--fuente2);
+}
+
+#novedades .parrafo{
+    margin: 15px;
+    font-family: var(--fuente3);
+}
+
+.contenedor-nov{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    margin: auto;
+    gap: 30px;
+}
+
+.prod-nov{
+    position: relative;
+    width: 294px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 25px;
+    z-index: 1;
+    background: var(--blanco);
+    box-shadow: 0 4px 15px rgba(0, 90, 141, 0.1); /* Sombra azul suave */
+}
+
+.prod-nov img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    z-index: 0;
+}
+
+.prod-nov:hover img{
+    transform: scale(1.1);
+}
+
+.prod-nov .cap{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 2;
+    padding: 20px;
+}
+
+.prod-nov:hover .cap{
+    opacity: 1;
+}
+
+.prod-nov .cap h3{
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    color: var(--blanco);
+    text-align: center;
+    font-family: var(--fuente2);
+}
+
+.prod-nov .precio-desde{
+    font-size: 18px;
+    color: #4DD0E1;
+    font-weight: bold;
+    margin: 10px 0;
+    font-family: var(--fuente3);
+}
+
+.prod-nov .btn-ver-opciones{
+    padding: 10px 20px;
+    background-color: var(--azul-claro);
+    color: var(--blanco);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+    transform: translateY(10px);
+    font-family: var(--fuente3);
+}
+
+.prod-nov:hover .btn-ver-opciones{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.prod-nov .btn-ver-opciones:hover{
+    background-color: var(--azul-medio); 
+    color: var(--blanco);
+    box-shadow: 0 4px 8px rgba(0, 131, 143, 0.3); /* Sombra azul */
+    transform: translateY(-2px);
+}
+
+/* Responsive Novedades */
+@media(max-width: 768px){
+    #novedades{
+        padding: 5px 20px;
+    }
+    
+    #novedades h2{
+        font-size: 32px;
+    }
+    
+    .contenedor-nov{
+        gap: 20px;
+    }
+    
+    .prod-nov{
+        width: 45%;
+        height: 400px;
+    }
+    
+    .prod-nov .cap h3{
+        font-size: 22px;
+    }
+    
+    .prod-nov .precio-desde{
+        font-size: 16px;
+    }
+    
+    .prod-nov .btn-ver-opciones{
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
+
+@media(max-width: 480px){
+    .prod-nov{
+        width: 100%;
+        height: 450px;
+    }
+    
+    #novedades h2{
+        font-size: 28px;
+    }
+}
+/*-----------------------------------------------------------------------------------------*/
+/*SABORES ACTUALIZADO*/
+#sabores {
+    padding: 5px 50px 30px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0px 0;
+}
+#sabores h2{
+    font-size: 50px;
+    margin: 1px;
+    font-family: var(--fuente2);
+}
+
+#sabores p{
+    margin: 15px;
+    font-family: var(--fuente3);
+}
+
+.contenedor-sabores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    max-width: 100%;
+    gap: 20px;
+    align-items: center;
+    margin: auto;
+}
+.sabor-item{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 25px;
+    margin: 10px;
+    z-index: 1;
+    box-shadow: 0px 4px 6px rgba(0, 90, 141, 0.2); /* Sombra azul */
+
+}
+
+.h-sab {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    z-index: 0;
+}
+
+.sabor-item:hover .h-sab {
+    transform: scale(1.1);
+}
+
+.cap-s {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Overlay negro mantenido */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 2;
+    color: var(--blanco);
+    padding: 15px;
+}
+
+.sabor-item:hover .cap-s {
+    opacity: 1;
+}
+
+.cap-s h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    font-family: var(--fuente2);
+}
+
+/* Botón Ver opciones para sabores */
+.cap-s .btn-ver-opciones {
+    padding: 8px 15px;
+    background-color: var(--azul-claro);
+    color: var(--blanco);
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0;
+    margin-top: 5px;
+    transition: all 0.3s ease;
+    transform: translateY(10px);
+    font-family: var(--fuente3);
+}
+
+.sabor-item:hover .btn-ver-opciones {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cap-s .btn-ver-opciones:hover {
+    background-color: var(--azul-medio); /* Azul medio en hover */
+    color: var(--blanco); /* Blanco */
+    box-shadow: 0 4px 8px rgba(0, 131, 143, 0.3); /* Sombra azul */
+    transform: translateY(-2px);
+}
+
+/* Responsive Sabores */
+@media(max-width: 768px) {
+    #sabores {
+        padding: 5px 20px 30px;
+    }
+    
+    #sabores h2 {
+        font-size: 36px;
+    }
+    
+    .sabor-item {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .cap-s h3 {
+        font-size: 16px;
+    }
+    
+    .cap-s .btn-ver-opciones {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}
+
+@media(max-width: 480px) {
+    #sabores h2 {
+        font-size: 28px;
+    }
+    
+    .sabor-item {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .cap-s h3 {
+        font-size: 14px;
+    }
+}
+/*-----------------------------------------------------------------------------------*/
+/*VER MAS*/
+.btn-verMas-Content{
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.btn-verMas{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background: linear-gradient(135deg, var(--azul-medio) 0%, var(--azul-oscuro) 100%); /* Azul medio a oscuro */
+    color: var(--blanco);
+    border: 2px solid transparent;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 131, 143, 0.3); /* Sombra azul */
+    position: relative;
+    overflow: hidden;
+    font-family: var(--fuente3);
+}
+
+.btn-verMas::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-verMas:hover::before {
+    left: 100%;
+}
+
+.btn-verMas:hover{
+    background: linear-gradient(135deg, var(--azul-claro) 0%, var(--azul-medio) 100%); /* Azul claro a medio */
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 172, 193, 0.4); /* Sombra azul claro */
+    border-color: var(--blanco); 
+}
+
+.btn-verMas i {
+    transition: transform 0.3s ease;
+}
+
+.btn-verMas:hover i {
+    transform: translateX(5px);
+}
+
+.btn-verMas:active {
+    transform: translateY(-1px) scale(1.02);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .btn-verMas {
+        padding: 12px 28px;
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 480px) {
+    .btn-verMas {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+}
